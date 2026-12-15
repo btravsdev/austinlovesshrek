@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-12-15T18:54:18.223Z",
+  "spaceId": "kopt5hwbm7f4",
+  "environment": "master",
+  "contentTypes": [
+    {
+      "id": "post",
+      "name": "Post",
+      "description": "",
+      "fieldCount": 3,
+      "fileName": "post.json"
+    },
+    {
+      "id": "page",
+      "name": "Page",
+      "description": "",
+      "fieldCount": 4,
+      "fileName": "page.json"
+    },
+    {
+      "id": "textAndImage",
+      "name": "TextAndImage",
+      "description": "",
+      "fieldCount": 3,
+      "fileName": "textAndImage.json"
+    }
+  ]
+}

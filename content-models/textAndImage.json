@@ -1,0 +1,56 @@
+{
+  "sys": {
+    "space": {
+      "sys": {
+        "type": "Link",
+        "linkType": "Space",
+        "id": "kopt5hwbm7f4"
+      }
+    },
+    "id": "textAndImage",
+    "type": "ContentType",
+    "createdAt": "2026-12-15T18:29:51.031Z",
+    "updatedAt": "2026-12-15T18:29:51.031Z",
+    "environment": {
+      "sys": {
+        "id": "master",
+        "type": "Link",
+        "linkType": "Environment"
+      }
+    },
+    "revision": 1
+  },
+  "displayField": "title",
+  "name": "TextAndImage",
+  "description": "",
+  "fields": [
+    {
+      "id": "body",
+      "name": "Body",
+      "type": "RichText",
+      "localized": false,
+      "required": false,
+      "disabled": false,
+      "omitted": false
+    },
+    {
+      "id": "img",
+      "name": "img",
+      "type": "Link",
+      "localized": false,
+      "required": false,
+      "disabled": false,
+      "omitted": false,
+      "linkType": "Asset"
+    },
+    {
+      "id": "title",
+      "name": "Title",
+      "type": "Symbol",
+      "localized": false,
+      "required": true,
+      "disabled": false,
+      "omitted": false
+    }
+  ]
+}
