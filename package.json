@@ -11,6 +11,7 @@
   },
   "dependencies": {
     "@contentful/live-preview": "^4.10.28",
+    "@contentful/node-apps-toolkit": "^4.1.0",
     "@contentful/rich-text-react-renderer": "^16.3.0",
     "contentful": "^11.12.11",
     "next": "16.5.1",

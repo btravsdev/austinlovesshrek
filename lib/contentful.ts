@@ -2,6 +2,12 @@ import { cacheLife, cacheTag } from "next/cache";
 import { createClient } from "contentful";
 import { readPage, type PageContent } from "@/lib/map-page";
 
+export const pagesCacheTag = "pages";
+
+export function pageCacheTag(slug: string) {
+  return `page:${slug}`;
+}
+
 function createContentfulClient(preview: boolean) {
   const space = process.env.CONTENTFUL_SPACE_ID;
   const accessToken = preview
@@ -28,7 +34,8 @@ function createContentfulClient(preview: boolean) {
 export async function getPageBySlug(slug: string): Promise<PageContent | null> {
   "use cache";
   cacheLife("max");
-  cacheTag(`page:${slug}`);
+  cacheTag(pagesCacheTag);
+  cacheTag(pageCacheTag(slug));
 
   const client = createContentfulClient(false);
   const pages = await client.getEntries({
